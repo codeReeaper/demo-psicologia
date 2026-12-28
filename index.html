@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     DEMO FICTÍCIA — Victor Andrade · Psicologia e Psicanálise
+     ------------------------------------------------------------
+     Demonstração criada pela Andrade Vixtor para apresentar a
+     profissionais de psicologia/psicanálise. Nome, textos e
+     monograma são fictícios (exemplo com o nome do Victor).
+
+     COMO ADAPTAR PARA UM CLIENTE REAL:
+     1. Troque o nome "Victor Andrade" pelo nome da profissional
+        (buscar e substituir no arquivo inteiro).
+     2. Troque o WhatsApp placeholder 5500000000000 pelo número
+        real (buscar "PLACEHOLDER" neste arquivo).
+     3. Troque o monograma/foto: assets/img/logo-simbolo.svg e
+        o bloco .sobre-foto no CSS.
+     4. Ajuste áreas de atendimento, cidade e perguntas frequentes.
+     5. Nunca prometa resultado terapêutico no texto (ética).
+     ============================================================ -->
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Victor Andrade — Psicologia e Psicanálise | Online e presencial</title>
+  <meta name="description" content="Psicologia e psicanálise: um espaço de escuta e acolhimento. Atendimento online para todo o Brasil e presencial no Rio de Janeiro. Agende sua primeira conversa pelo WhatsApp.">
+
+  <!-- Favicon: monograma fictício -->
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo-simbolo.svg">
+
+  <!-- Fonte serifada elegante dos títulos (com fallback serifado) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ================= CABEÇALHO ================= -->
+  <header class="cabecalho">
+    <div class="container cabecalho-interno">
+      <a class="marca" href="#inicio" aria-label="Victor Andrade — Psicologia e Psicanálise">
+        <img src="assets/img/logo-simbolo.svg" alt="" width="44" height="44">
+        <span class="marca-texto">
+          <strong>Victor Andrade</strong>
+          <small>Psicologia e Psicanálise</small>
+        </span>
+      </a>
+
+      <!-- Botão do menu no celular -->
+      <button class="menu-botao" id="menuBotao" aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+      <nav class="menu" id="menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#areas">Áreas de atendimento</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#perguntas">Perguntas frequentes</a>
+        <!-- PLACEHOLDER: trocar 5500000000000 pelo WhatsApp real -->
+        <a class="menu-cta" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20primeira%20conversa." target="_blank" rel="noopener">Agendar conversa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+      <div class="container hero-interno">
+        <p class="hero-etiqueta revelar">Atendimento online e presencial</p>
+        <h1 class="revelar">Um espaço para <em>se escutar</em></h1>
+        <p class="hero-texto revelar">
+          Às vezes a gente só precisa de um lugar seguro para colocar em
+          palavras o que está pesando. Aqui, a escuta é sem pressa e sem
+          julgamento — no seu ritmo, online ou presencial.
+        </p>
+        <div class="hero-botoes revelar">
+          <!-- PLACEHOLDER: trocar 5500000000000 pelo WhatsApp real -->
+          <a class="botao botao-principal" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20primeira%20conversa." target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+          <a class="botao botao-secundario" href="#como-funciona">Como funciona</a>
+        </div>
+        <p class="hero-nota revelar">Primeira conversa para nos conhecermos e entender o que você procura.</p>
+      </div>
+    </section>
+
+    <!-- ================= SOBRE ================= -->
+    <section id="sobre" class="secao">
+      <div class="container sobre-interno">
+        <!-- Foto: placeholder em gradiente com monograma.
+             Para usar foto real, troque este bloco por <img>. -->
+        <div class="sobre-foto revelar" aria-hidden="true">
+          <span class="sobre-monograma">VA</span>
+        </div>
+        <div class="sobre-texto revelar">
+          <p class="etiqueta">Sobre</p>
+          <h2>Escuta, presença e cuidado</h2>
+          <p>
+            Sou psicólogo(a) e trabalho com a abordagem psicanalítica,
+            acompanhando pessoas em momentos de ansiedade, conflitos nos
+            relacionamentos, lutos, recomeços e na busca por se conhecer
+            melhor.
+          </p>
+          <p>
+            Meu trabalho é oferecer um espaço de escuta onde você possa
+            falar livremente, no seu tempo, e construir — sessão a sessão —
+            uma relação mais leve consigo e com a sua história.
+          </p>
+          <ul class="sobre-lista">
+            <li>Atendimento online para todo o Brasil</li>
+            <li>Atendimento presencial no Rio de Janeiro — RJ</li>
+            <li>Sigilo garantido em todas as sessões</li>
+          </ul>
+          <!-- PLACEHOLDER: ao adaptar, incluir CRP real da profissional aqui -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ÁREAS DE ATENDIMENTO ================= -->
+    <section id="areas" class="secao secao-alternada">
+      <div class="container">
+        <p class="etiqueta revelar">Áreas de atendimento</p>
+        <h2 class="revelar">Com o que posso te acompanhar</h2>
+        <p class="secao-sub revelar">
+          Cada processo é único. Estes são alguns dos temas que costumam
+          aparecer no consultório:
+        </p>
+
+        <div class="areas-grade">
+          <article class="area-card revelar">
+            <span class="area-icone" aria-hidden="true">◐</span>
+            <h3>Ansiedade</h3>
+            <p>Preocupação constante, tensão, dificuldade para relaxar e pensamentos que não desligam.</p>
+          </article>
+          <article class="area-card revelar">
+            <span class="area-icone" aria-hidden="true">◎</span>
+            <h3>Relacionamentos</h3>
+            <p>Conflitos, repetições que machucam, dificuldade de se comunicar e de colocar limites.</p>
+          </article>
+          <article class="area-card revelar">
+            <span class="area-icone" aria-hidden="true">✿</span>
+            <h3>Autoestima</h3>
+            <p>Autocrítica dura, comparação constante e a sensação de nunca ser suficiente.</p>
+          </article>
+          <article class="area-card revelar">
+            <span class="area-icone" aria-hidden="true">☾</span>
+            <h3>Luto e recomeços</h3>
+            <p>Perdas, términos e mudanças de vida que pedem tempo e elaboração.</p>
+          </article>
+          <article class="area-card revelar">
+            <span class="area-icone" aria-hidden="true">≋</span>
+            <h3>Esgotamento e burnout</h3>
+            <p>Cansaço que o descanso não resolve, pressão no trabalho e perda de sentido.</p>
+          </article>
+          <article class="area-card revelar">
+            <span class="area-icone" aria-hidden="true">✦</span>
+            <h3>Autoconhecimento</h3>
+            <p>Entender seus padrões, suas escolhas e o que você realmente deseja.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COMO FUNCIONA ================= -->
+    <section id="como-funciona" class="secao">
+      <div class="container">
+        <p class="etiqueta revelar">Como funciona</p>
+        <h2 class="revelar">Do primeiro contato ao processo</h2>
+
+        <ol class="passos">
+          <li class="passo revelar">
+            <span class="passo-numero">01</span>
+            <h3>Primeira conversa</h3>
+            <p>Você chama no WhatsApp, conta brevemente o que procura e combinamos o melhor horário. Sem compromisso.</p>
+          </li>
+          <li class="passo revelar">
+            <span class="passo-numero">02</span>
+            <h3>Sessões semanais</h3>
+            <p>Os encontros acontecem uma vez por semana, em dia e horário fixos, para o processo ter continuidade.</p>
+          </li>
+          <li class="passo revelar">
+            <span class="passo-numero">03</span>
+            <h3>Online ou presencial</h3>
+            <p>Você escolhe: por videochamada, de onde estiver, ou presencialmente no consultório.</p>
+          </li>
+          <li class="passo revelar">
+            <span class="passo-numero">04</span>
+            <h3>Sigilo sempre</h3>
+            <p>Tudo o que é dito em sessão é sigiloso, conforme o código de ética da profissão.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= PERGUNTAS FREQUENTES ================= -->
+    <section id="perguntas" class="secao secao-alternada">
+      <div class="container perguntas-interno">
+        <p class="etiqueta revelar">Perguntas frequentes</p>
+        <h2 class="revelar">Dúvidas comuns de quem está começando</h2>
+
+        <!-- Acordeão simples com <details>: funciona sem JavaScript -->
+        <details class="pergunta revelar">
+          <summary>Quanto tempo dura uma sessão?</summary>
+          <p>Em geral, cerca de 50 minutos, uma vez por semana. Na primeira conversa combinamos o formato que faz mais sentido para você.</p>
+        </details>
+        <details class="pergunta revelar">
+          <summary>Terapia online funciona mesmo?</summary>
+          <p>Funciona. O atendimento online segue os mesmos cuidados do presencial — sigilo, horário fixo e escuta atenta. Você só precisa de um lugar tranquilo e privado para falar.</p>
+        </details>
+        <details class="pergunta revelar">
+          <summary>O que eu falar fica em sigilo?</summary>
+          <p>Sim. O sigilo profissional é garantido pelo código de ética: nada do que é dito em sessão é compartilhado.</p>
+        </details>
+        <details class="pergunta revelar">
+          <summary>Preciso saber o que falar na primeira sessão?</summary>
+          <p>Não. Muita gente chega sem saber por onde começar — e tudo bem. A primeira conversa é justamente para a gente se conhecer e entender o que você busca.</p>
+        </details>
+        <details class="pergunta revelar">
+          <summary>Como faço para agendar?</summary>
+          <p>É só chamar no WhatsApp pelo botão desta página. Respondemos com os horários disponíveis e combinamos a primeira conversa.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ================= AGENDAMENTO ================= -->
+    <section id="agendar" class="secao">
+      <div class="container agendar-interno">
+        <div class="agendar-texto revelar">
+          <p class="etiqueta">Agendamento</p>
+          <h2>Vamos conversar?</h2>
+          <p>
+            Preencha rapidinho ao lado e a mensagem chega pronta no
+            WhatsApp — ou, se preferir, chame direto pelo botão.
+          </p>
+          <!-- PLACEHOLDER: trocar 5500000000000 pelo WhatsApp real -->
+          <a class="botao botao-principal" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20primeira%20conversa." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+          <p class="agendar-local">Rio de Janeiro — RJ · Online para todo o Brasil</p>
+        </div>
+
+        <!-- Formulário simples: monta a mensagem e abre o WhatsApp.
+             A lógica fica em assets/js/main.js -->
+        <form class="agendar-form revelar" id="formAgendamento">
+          <label for="campoNome">Seu nome</label>
+          <input type="text" id="campoNome" name="nome" placeholder="Como posso te chamar?" autocomplete="name">
+
+          <span class="form-rotulo">Você prefere atendimento:</span>
+          <div class="form-opcoes">
+            <label class="form-opcao">
+              <input type="radio" name="preferencia" value="online" checked>
+              <span>Online</span>
+            </label>
+            <label class="form-opcao">
+              <input type="radio" name="preferencia" value="presencial">
+              <span>Presencial</span>
+            </label>
+            <label class="form-opcao">
+              <input type="radio" name="preferencia" value="ainda não sei">
+              <span>Ainda não sei</span>
+            </label>
+          </div>
+
+          <label for="campoMensagem">Quer contar um pouquinho? (opcional)</label>
+          <textarea id="campoMensagem" name="mensagem" rows="3" placeholder="Ex.: tenho me sentido muito ansioso(a) ultimamente..."></textarea>
+
+          <button type="submit" class="botao botao-principal botao-largo">Enviar pelo WhatsApp</button>
+          <p class="form-nota">Ao enviar, o WhatsApp abre com a mensagem pronta. Nada é salvo neste site.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= RODAPÉ ================= -->
+  <footer class="rodape">
+    <div class="container rodape-interno">
+      <p><strong>Victor Andrade</strong> — Psicologia e Psicanálise</p>
+      <p>Rio de Janeiro — RJ · Online para todo o Brasil</p>
+      <p class="rodape-credito">Demonstração criada pela <a href="https://andrade-vixtor.netlify.app/" target="_blank" rel="noopener">Andrade Vixtor</a></p>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp -->
+  <!-- PLACEHOLDER: trocar 5500000000000 pelo WhatsApp real -->
+  <a class="whats-flutuante" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20primeira%20conversa." target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.4 7L5 29l7.3-1.9c1.2.5 2.4.8 3.7.8 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.6c-1.2 0-2.4-.3-3.4-.9l-.3-.1-2.6.7.7-2.5-.2-.3c-.7-1.1-1.1-2.4-1.1-3.7C9.1 12.9 12.2 9.8 16 9.8s6.9 3.1 6.9 6.9-3.1 7.9-6.9 7.9zm3.8-5.2c-.2-.1-1.2-.6-1.4-.7-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1-2.3-1.1-3.8-3.3-4-3.5-.1-.2.9-1 .3-2.1-.1-.2-.3-.7-.4-.9-.1-.2-.2-.2-.4-.2h-.3c-.1 0-.3.1-.5.3-.2.2-.6.6-.6 1.6s.7 1.9.8 2c.1.2 1.4 2.2 3.5 3.1.5.2.9.4 1.2.5.5.2 1 .1 1.3.1.4-.1 1.2-.5 1.4-1 .2-.5.2-.9.1-1 0-.1-.2-.2-.4-.3z"/></svg>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

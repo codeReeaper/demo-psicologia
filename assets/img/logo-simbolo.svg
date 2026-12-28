@@ -1,0 +1,17 @@
+<!-- Monograma fictício "VA" — Victor Andrade · Psicologia e Psicanálise
+     Círculo em verde sálvia com flor simples em terracota.
+     Para adaptar: troque as letras e as cores, mantendo o nome do arquivo. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="47" fill="#f6f0e7" stroke="#8ba888" stroke-width="2.5"/>
+  <circle cx="50" cy="50" r="40" fill="none" stroke="#c07a56" stroke-width="1" opacity="0.55"/>
+  <!-- florzinha simples acima das letras -->
+  <g fill="#c07a56" opacity="0.9">
+    <ellipse cx="50" cy="24" rx="3.2" ry="5.5"/>
+    <ellipse cx="42.5" cy="28.5" rx="3.2" ry="5.5" transform="rotate(-50 42.5 28.5)"/>
+    <ellipse cx="57.5" cy="28.5" rx="3.2" ry="5.5" transform="rotate(50 57.5 28.5)"/>
+  </g>
+  <circle cx="50" cy="29" r="2.6" fill="#8ba888"/>
+  <text x="50" y="66" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="30" letter-spacing="2" fill="#3d2f28">VA</text>
+</svg>
